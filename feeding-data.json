@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T17:28:14.129Z",
+  "updatedAt": "2026-12-07T17:29:03.481Z",
   "pets": [
     {
       "id": "0865826f-79d8-4d0a-a6ee-926ab13c6346",
@@ -12,9 +12,10 @@
       ],
       "feedingPeriodDays": 7,
       "feederType": "Mouse",
-      "feederWeightGrams": 40,
       "createdAt": "2026-09-08T05:50:20.615Z",
-      "coverAt": "1788846692266"
+      "coverAt": "1788846692266",
+      "sex": "unsexed",
+      "feederAmount": "50g"
     },
     {
       "id": "099dd739-7a0b-4d00-9561-836e29fa42ce",
