@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T17:24:48.821Z",
+  "updatedAt": "2026-12-07T17:25:50.537Z",
   "pets": [
     {
       "id": "0865826f-79d8-4d0a-a6ee-926ab13c6346",
@@ -1642,6 +1642,18 @@
       "outcome": "fed",
       "extensionDays": 0,
       "createdAt": "2026-10-04T16:22:57.407Z",
+      "tags": [
+        "Ate"
+      ]
+    },
+    {
+      "id": "85a77b77-b8d3-4471-b3d1-aa4d045cf690",
+      "petId": "44804200-1fa4-45f6-b998-87108fb48627",
+      "date": "2026-12-07",
+      "note": "",
+      "outcome": "fed",
+      "extensionDays": 0,
+      "createdAt": "2026-12-07T17:25:50.281Z",
       "tags": [
         "Ate"
       ]
