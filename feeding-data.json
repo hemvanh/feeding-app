@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T17:26:19.088Z",
+  "updatedAt": "2026-12-07T17:27:35.149Z",
   "pets": [
     {
       "id": "0865826f-79d8-4d0a-a6ee-926ab13c6346",
@@ -300,12 +300,12 @@
         "Pastel",
         "Het DG"
       ],
-      "feedingPeriodDays": 5,
+      "feedingPeriodDays": 6,
       "feederType": "Mouse",
-      "feederWeightGrams": 40,
       "createdAt": "2026-09-08T08:38:22.495Z",
       "sex": "female",
-      "coverAt": "1788979259862"
+      "coverAt": "1788979259862",
+      "feederAmount": "50g"
     },
     {
       "id": "c46785d7-af1b-4305-aee7-611a3a675fbc",
