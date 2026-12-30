@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T09:51:22.099Z",
+  "updatedAt": "2026-12-30T09:51:42.411Z",
   "pets": [
     {
       "id": "0865826f-79d8-4d0a-a6ee-926ab13c6346",
@@ -755,6 +755,18 @@
       "createdAt": "2026-11-08T17:46:58.697Z",
       "tags": [
         "Ate"
+      ]
+    },
+    {
+      "id": "1b497024-bc1c-4f4e-902d-86cf60f02968",
+      "petId": "0865826f-79d8-4d0a-a6ee-926ab13c6346",
+      "date": "2026-12-30",
+      "note": "",
+      "outcome": "refused",
+      "extensionDays": 3,
+      "createdAt": "2026-12-30T09:51:42.153Z",
+      "tags": [
+        "Refused"
       ]
     },
     {
